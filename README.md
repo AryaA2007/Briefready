@@ -106,7 +106,7 @@ Growing question bank, Tamil-English and Hinglish support, voice notes, team acc
 - **Gargi Pansari** (rules, testing, docs): _add your contribution_
 
 ## AI disclosure
-Claude, ChatGPT and Google Antigravity were used for planning, code, testing and documentation.
+Claude, ChatGPT and Google Antigravity were used for planning and testing.
 
 ## User feedback
 _Add real feedback here after testing with users._
