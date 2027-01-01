@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@theme {
+  --color-ink: #241733;
+  --color-muted: #625a6e;
+  --color-brand-900: #3b1e54;
+  --color-brand-700: #5b2e86;
+  --color-brand-100: #efe8f7;
+  --color-brand-50: #f8f5fb;
+  --color-line: #ebe5f2;
+  --color-rail: #1c0f2b;
+  --color-canvas: #ddd2f0;
+  --color-shell: #fbfafd;
+  --color-violet: #c8b3f2;
+  --color-mint: #cfe9df;
+  --color-peach: #f9d2a6;
+  --color-rose: #f6c9cf;
+  --color-sky: #cfdcf7;
+}
+
+body {
+  margin: 0;
+  background: var(--color-shell);
+  color: var(--color-ink);
+  font-family: "Plus Jakarta Sans Variable", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+select,
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-700);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
